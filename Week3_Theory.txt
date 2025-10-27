@@ -1,0 +1,12 @@
+Week 3: Introduction to Data Analysis - Working with Real Data
+
+📘 Theory Concepts:
+• What is Data Analysis and why it's important
+• Using the Pandas library for Excel-like operations
+• Reading CSV files in Python
+• Exploring dataset: viewing rows, columns, and summary
+• Cleaning Data: fixing missing or incorrect values
+• Simple statistics using Pandas: mean, max, min, etc.
+
+Pandas allows us to handle and analyze large datasets easily. 
+We can read data, process it, and get insights like totals, averages, and best-selling products.
